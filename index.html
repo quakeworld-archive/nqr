@@ -1,55 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<meta charset="utf-8"><html><head><meta name="viewport" content="width=device-width">
 <title>Nations Quake Rank (NQR)</title>
 <style>
-body { margin: 0; padding: 2em; background: #e5e5e5; color: #444; font: 14px/1.4 Verdana, sans-serif; }
-.page { max-width: 1100px; margin: 0 auto; }
-h1 { font-weight: normal; color: #222; margin-bottom: 0.2em; }
-.subtitle { color: #666; margin: 0; }
-.seasons { display: grid; grid-template-columns: repeat(auto-fill, 294px); gap: 2em; margin: 2em 0; }
-.season { width: 294px; text-align: center; text-decoration: none; color: #666; }
-.season .logo { width: 288px; height: 130px; display: flex; align-items: center; justify-content: center; margin: 0 0 0.5em; background: #000; padding: 2px; border: 1px solid #bbb; border-radius: 4px; }
-.season img { max-width: 288px; max-height: 130px; }
-.season:hover { color: #000; }
-.season:hover .logo { border-color: skyblue; }
-.list { margin: 2em 0; }
-.list .season { display: block; width: auto; text-align: left; margin: 12px 0; }
-.list .name { font-size: 1.3em; font-weight: bold; color: #222; }
-.list .season:hover .name { color: skyblue; }
-.other { margin: 3em 0; }
-.other a { color: #666; }
-</style>
-</head>
-<body>
-<div class="page">
-<h1>Nations Quake Rank (NQR)</h1>
-<p class="subtitle">QuakeWorld 4on4 TDM league (2000-2011)</p>
-<div class="list">
-<a class="season" href="nqr1/"><div class="name">NQR Season 1</div><div>Nov 2000 - May 2001</div></a>
-<a class="season" href="nqr2/"><div class="name">NQR Season 2</div><div>Jan-May 2002</div></a>
-<a class="season" href="nqr3/"><div class="name">NQR Season 3</div><div>Sep 2002 - Jan 2003</div></a>
-<a class="season" href="nqr4/"><div class="name">NQR Season 4</div><div>Mar-Sep 2003</div></a>
-<a class="season" href="nqr5/"><div class="name">NQR Season 5</div><div>Oct-Dec 2003</div></a>
-<a class="season" href="nqr6/"><div class="name">NQR Season 6</div><div>Feb-Jun 2004</div></a>
-<a class="season" href="summer/"><div class="name">NQR Summercup</div><div>Jun-Aug 2004</div></a>
-<a class="season" href="nqr7/"><div class="name">NQR Season 7</div><div>Oct 2004 - Jan 2005</div></a>
-<a class="season" href="ctf1/"><div class="name">NQR CTF Season 1</div><div>Feb-Apr 2005</div></a>
-<a class="season" href="nqr8/"><div class="name">NQR Season 8</div><div>Mar-May 2005</div></a>
-<a class="season" href="na/"><div class="name">NQR North America Season 1</div><div>Mar 2005</div></a>
-<a class="season" href="ladder/4on4_2/"><div class="name">NQR Ladder 2</div><div>Oct 2005 - Apr 2006</div></a>
-<a class="season" href="ladder/2on2/"><div class="name">NQR 2on2 Ladder</div><div>Feb-May 2006</div></a>
-<a class="season" href="ladder/2on2na/"><div class="name">NQR 2on2 Ladder North America</div><div>Feb-Mar 2006</div></a>
-<a class="season" href="nqr9/"><div class="name">NQR Season 9</div><div>Mar-Jun 2006</div></a>
-<a class="season" href="ladder/4on4_3/"><div class="name">NQR Ladder 3</div><div>Jun 2006</div></a>
-<a class="season" href="nqr10/"><div class="name">NQR Season 10</div><div>Feb-May 2007</div></a>
-<a class="season" href="nqr11/"><div class="name">NQR Season 11</div><div>Feb-May 2008</div></a>
-<a class="season" href="ladder/1on1_summer2011/"><div class="name">NQR 1on1 Ladder Summer 2011</div><div>Apr-Jun 2011</div></a>
-<a class="season" href="ladder/4on4_summer2011/"><div class="name">NQR 4on4 Ladder Summer 2011</div><div>Apr-May 2011</div></a>
-<a class="season" href="ladder/2on2_summer2011/"><div class="name">NQR 2on2 Ladder Summer 2011</div><div>Apr-May 2011</div></a>
+:root { color-scheme: dark }
+body { background: #14181d; color: #c9ced6; font: 14px Verdana, sans-serif; margin: 0 auto; max-width: 960px; padding: 32px 16px }
+header { align-items: end; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; margin-bottom: 32px }
+h1, h2 { margin: 0 }
+h1 { color: #fff; font-size: 40px }
+h2 { color: #8f99a6; font-size: 18px; font-weight: normal; margin-top: 8px }
+a { color: skyblue }
+p { line-height: 1.6; margin: 0; text-align: right }
+.cards { display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) }
+.card { background: #1f252d; border-radius: 6px; box-shadow: 0 0 0 0 #1e90ff, 0 4px 12px rgb(0 0 0 / 45%); overflow: hidden; padding-bottom: 12px; text-decoration: none; transition: box-shadow 0.25s }
+.card:hover, .card:focus-visible { box-shadow: 0 0 0 3px #1e90ff, 0 4px 12px rgb(0 0 0 / 45%); outline: none }
+.card img { display: block; height: auto; margin-bottom: 12px; width: 100% }
+.card b, .card span { display: block; padding: 0 12px }
+.card b { color: #fff; font-size: 16px; margin-bottom: 4px }
+.card span { color: #8f99a6; font-size: 12px }
+</style></head>
+<body><header><div><h1>Nations Quake Rank (NQR)</h1>
+<h2>QuakeWorld 4on4 TDM league (2000-2011)</h2></div></header>
+<div class="cards">
+<a class="card" href="nqr1/"><img src="nqr1/screenshot.webp" width="800" height="600" alt=""><b>NQR Season 1</b><span>Nov 2000 - May 2001</span></a>
+<a class="card" href="nqr2/"><img src="nqr2/screenshot.webp" width="800" height="600" alt=""><b>NQR Season 2</b><span>Jan-May 2002</span></a>
+<a class="card" href="nqr3/"><img src="nqr3/screenshot.webp" width="800" height="600" alt=""><b>NQR Season 3</b><span>Sep 2002 - Jan 2003</span></a>
+<a class="card" href="nqr4/"><img src="nqr4/screenshot.webp" width="800" height="600" alt=""><b>NQR Season 4</b><span>Mar-Sep 2003</span></a>
+<a class="card" href="nqr5/"><img src="nqr5/screenshot.webp" width="800" height="600" alt=""><b>NQR Season 5</b><span>Oct-Dec 2003</span></a>
+<a class="card" href="nqr6/"><img src="nqr6/screenshot.webp" width="800" height="600" alt=""><b>NQR Season 6</b><span>Feb-Jun 2004</span></a>
+<a class="card" href="summer/"><img src="summer/screenshot.webp" width="800" height="600" alt=""><b>NQR Summercup</b><span>Jun-Aug 2004</span></a>
+<a class="card" href="nqr7/"><img src="nqr7/screenshot.webp" width="800" height="600" alt=""><b>NQR Season 7</b><span>Oct 2004 - Jan 2005</span></a>
+<a class="card" href="ctf1/"><img src="ctf1/screenshot.webp" width="800" height="600" alt=""><b>NQR CTF Season 1</b><span>Feb-Apr 2005</span></a>
+<a class="card" href="nqr8/"><img src="nqr8/screenshot.webp" width="800" height="600" alt=""><b>NQR Season 8</b><span>Mar-May 2005</span></a>
+<a class="card" href="na/"><img src="na/screenshot.webp" width="800" height="600" alt=""><b>NQR North America Season 1</b><span>Mar 2005</span></a>
+<a class="card" href="ladder/4on4_2/"><img src="ladder/4on4_2/screenshot.webp" width="800" height="600" alt=""><b>NQR Ladder 2</b><span>Oct 2005 - Apr 2006</span></a>
+<a class="card" href="ladder/2on2/"><img src="ladder/2on2/screenshot.webp" width="800" height="600" alt=""><b>NQR 2on2 Ladder</b><span>Feb-May 2006</span></a>
+<a class="card" href="ladder/2on2na/"><img src="ladder/2on2na/screenshot.webp" width="800" height="600" alt=""><b>NQR 2on2 Ladder North America</b><span>Feb-Mar 2006</span></a>
+<a class="card" href="nqr9/"><img src="nqr9/screenshot.webp" width="800" height="600" alt=""><b>NQR Season 9</b><span>Mar-Jun 2006</span></a>
+<a class="card" href="ladder/4on4_3/"><img src="ladder/4on4_3/screenshot.webp" width="800" height="600" alt=""><b>NQR Ladder 3</b><span>Jun 2006</span></a>
+<a class="card" href="nqr10/"><img src="nqr10/screenshot.webp" width="800" height="600" alt=""><b>NQR Season 10</b><span>Feb-May 2007</span></a>
+<a class="card" href="nqr11/"><img src="nqr11/screenshot.webp" width="800" height="600" alt=""><b>NQR Season 11</b><span>Feb-May 2008</span></a>
+<a class="card" href="ladder/1on1_summer2011/"><img src="ladder/1on1_summer2011/screenshot.webp" width="800" height="600" alt=""><b>NQR 1on1 Ladder Summer 2011</b><span>Apr-Jun 2011</span></a>
+<a class="card" href="ladder/4on4_summer2011/"><img src="ladder/4on4_summer2011/screenshot.webp" width="800" height="600" alt=""><b>NQR 4on4 Ladder Summer 2011</b><span>Apr-May 2011</span></a>
+<a class="card" href="ladder/2on2_summer2011/"><img src="ladder/2on2_summer2011/screenshot.webp" width="800" height="600" alt=""><b>NQR 2on2 Ladder Summer 2011</b><span>Apr-May 2011</span></a>
 </div>
-
-</div>
-</body>
-</html>
+</body></html>
